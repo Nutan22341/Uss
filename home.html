@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Campus Grievance — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-soft">
+  <aside class="sidebar">
+    <div class="side-brand">
+      <div class="logo small">CG</div>
+      <h3>Campus Grievance</h3>
+      <!-- <p class="muted tiny">Student support & redressal</p> -->
+    </div>
+    <nav>
+      <a href="home.html" class="active">Home</a>
+      <a href="submit.html">Submit</a>
+      <a href="track.html">Track</a>
+      <a href="submissions.html">My Submissions</a>
+      <a href="#" class="muted small">Help</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <header class="topbar">
+      <div class="nav-section">
+        <h2>Submit a New Grievance</h2>
+      </div>
+      <div class="profile">N</div>
+    </header>
+
+    <section class="form-card">
+      <form id="quickForm" class="stack">
+        <div class="row">
+          <select required>
+            <option value="">Category*</option>
+            <option>Hostel</option>
+            <option>Library</option>
+            <option>Academics</option>
+          </select>
+          <input type="text" placeholder="Title*" required />
+        </div>
+
+        <textarea placeholder="Details*" required></textarea>
+
+        <div class="small muted">Attach evidence (optional)</div>
+        <div class="filebox">Choose file</div>
+
+        <label class="checkbox">
+          <input type="checkbox" /> Submit anonymously
+        </label>
+
+        <div class="actions">
+          <a href="submit.html" class="btn ghost">Open full form</a>
+          <button class="btn primary" id="quickSubmit">Submit Grievance</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
